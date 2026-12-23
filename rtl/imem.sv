@@ -1,9 +1,7 @@
 module imem #(
     parameter INIT_FILE = "asm/test_basic.hex"
 ) (
-    /* verilator lint_off UNUSEDSIGNAL */
     input  logic [31:0] addr,
-    /* verilator lint_on UNUSEDSIGNAL */
     output logic [31:0] instr
 );
 
